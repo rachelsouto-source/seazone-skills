@@ -1,0 +1,15 @@
+{
+  "name": "seazone-skills",
+  "description": "Skills internas da Seazone para automação de deploy e gestão de projetos",
+  "version": "1.0.0",
+  "author": {
+    "name": "Seazone Tech",
+    "email": "tech@seazone.com.br"
+  },
+  "homepage": "https://github.com/seazone-tech/seazone-skills",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seazone-tech/seazone-skills"
+  },
+  "license": "MIT"
+}
